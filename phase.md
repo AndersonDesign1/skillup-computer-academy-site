@@ -6,14 +6,14 @@ The product requirements live in [PRD.md](PRD.md). Requirement IDs in this check
 
 ## Progress tracker
 
-- Overall status: Not started
+- Overall status: In progress
 - Current phase: Phase 0 - Project setup
-- Next action: Create the project repository and scaffold the TanStack Start app.
+- Next action: Scaffold the TanStack Start app into app/ and confirm that it runs locally.
 - Last updated: 2026-11-30
 
 | Phase | Status | Exit condition |
 | --- | --- | --- |
-| 0. Project setup | Not started | App runs locally and a Netlify preview deploys from GitHub. |
+| 0. Project setup | In progress | App runs locally and a Netlify preview deploys from GitHub. |
 | 1. Client interview and brief | Not started | Client actor approves the one-page brief. |
 | 2. Content and AI images | Not started | Approved copy, FAQ, four images, and saved prompts are ready. |
 | 3. Website | Not started | Responsive website is complete and every section uses approved facts. |
@@ -37,8 +37,8 @@ The product requirements live in [PRD.md](PRD.md). Requirement IDs in this check
 **Requirements:** NFR-03, NFR-04, NFR-05
 
 - [ ] Confirm that SkillUp Computer Academy, Card 45, is your business assignment in the picker. Record the student code outside the public repository.
-- [ ] Create an empty public GitHub repository named skillup-computer-academy-site. Do not add a README, license, or gitignore from GitHub.
-- [ ] Initialize this project folder as a Git repository on main. Stage phase.md and PRD.md, commit them, add the new GitHub repository as origin, and push main.
+- [x] Create an empty public GitHub repository named skillup-computer-academy-site. Do not add a README, license, or gitignore from GitHub.
+- [x] Initialize this project folder as a Git repository on main. Stage phase.md and PRD.md, commit them, add the new GitHub repository as origin, and push main.
 - [ ] Keep the repository free of passwords, API keys, bot tokens, private client records, and student codes.
 - [ ] Create a local submission folder named submission and add it to .gitignore. Keep the approved brief and test screenshots there.
 - [ ] Scaffold a React and TypeScript TanStack Start app in app/ with the TanStack CLI. Keep phase.md and PRD.md at the repository root. Use npm unless the course requires another package manager.
@@ -206,10 +206,3 @@ The product requirements live in [PRD.md](PRD.md). Requirement IDs in this check
 
 - Capstone-Student-Brief.pdf
 - Capstone-Client-Cards.pdf, Card 45
-
-
-
-
-
-
-
