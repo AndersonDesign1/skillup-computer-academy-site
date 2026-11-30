@@ -8,7 +8,7 @@ The product requirements live in [PRD.md](PRD.md). Requirement IDs in this check
 
 - Overall status: In progress
 - Current phase: Phase 0 - Project setup
-- Next action: Scaffold the TanStack Start app into app/ and confirm that it runs locally.
+- Next action: Connect the Netlify project to GitHub and publish the first deploy.
 - Last updated: 2026-11-30
 
 | Phase | Status | Exit condition |
@@ -41,15 +41,18 @@ The product requirements live in [PRD.md](PRD.md). Requirement IDs in this check
 - [x] Initialize this project folder as a Git repository on main. Stage phase.md and PRD.md, commit them, add the new GitHub repository as origin, and push main.
 - [ ] Keep the repository free of passwords, API keys, bot tokens, private client records, and student codes.
 - [ ] Create a local submission folder named submission and add it to .gitignore. Keep the approved brief and test screenshots there.
-- [ ] Scaffold a React and TypeScript TanStack Start app in app/ with the TanStack CLI. Keep phase.md and PRD.md at the repository root. Use npm unless the course requires another package manager.
+- [x] Scaffold a React and TypeScript TanStack Start app in app/ with the TanStack CLI. Keep phase.md and PRD.md at the repository root. Use npm unless the course requires another package manager.
 - [ ] Start the app locally and confirm that its starter page loads.
-- [ ] Add the official Netlify TanStack Start Vite plugin and the Netlify configuration required by the current TanStack Start hosting guide. Set app/ as the Netlify base directory.
-- [ ] Connect the GitHub repository to Netlify. Set main as the production branch and enable deploy previews for pull requests. Deploy the starter page as a preview.
+- [x] Add the official Netlify TanStack Start Vite plugin and the Netlify configuration required by the current TanStack Start hosting guide. Set app/ as the Netlify base directory.
+- [x] Create the Netlify project skillup-computer-academy-site.
+- [ ] Connect the GitHub repository to the Netlify project. Set main as the production branch and enable deploy previews for pull requests. Publish the starter page.
 - [ ] Record the GitHub repository URL and Netlify preview URL in your private notes.
 - [ ] Do not provision Neon Postgres or Better Auth for this version. The site has no private account area or app-owned records.
 - [ ] Do not reuse the capstone-business-picker Neon project. It supports a separate course tool.
 
 **Phase exit:** The local app starts, the repository contains the app, and Netlify builds a preview from GitHub.
+
+**Current blocker:** The Netlify plugin can create an empty project and read deploy status, but it has no action to link a repository or upload a deploy. The browser sign-in requires GitHub authentication.
 
 **If blocked:** Record a missing GitHub or Netlify account connection here. Continue with client research while access is restored.
 

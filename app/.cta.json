@@ -1,0 +1,20 @@
+{
+  "bundler": "vite",
+  "projectName": "app",
+  "mode": "file-router",
+  "typescript": true,
+  "packageManager": "npm",
+  "includeExamples": false,
+  "tailwind": false,
+  "projectPreset": "blank",
+  "routerOnly": false,
+  "addOnOptions": {},
+  "git": false,
+  "install": true,
+  "intent": false,
+  "version": 1,
+  "framework": "react",
+  "chosenAddOns": [
+    "netlify"
+  ]
+}
